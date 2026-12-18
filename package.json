@@ -1,0 +1,37 @@
+{
+  "name": "hangmamastorage",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"node --watch server.js\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/romzanzbarchive/hangmamastorage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/romzanzbarchive/hangmamastorage/issues"
+  },
+  "homepage": "https://github.com/romzanzbarchive/hangmamastorage#readme",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "supertest": "^7.3.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "concurrently": "^10.1.0",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0"
+  }
+}

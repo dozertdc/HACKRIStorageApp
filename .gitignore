@@ -2,6 +2,13 @@
 Thumbs.db
 ehthumbs.db
 
+# Node and Vite
+node_modules/
+dist/
+data/*.sqlite
+data/uploads/
+.env
+
 # Folder config file
 Desktop.ini
 

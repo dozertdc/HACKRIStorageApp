@@ -1,46 +1,15 @@
-<!DOCTYPE html>
-<html>
-
-<head>
-    <title>Storage App</title>
-    <meta charset="utf-8" />
-    <link href="kendo/styles/kendo.mobile.all.min.css" rel="stylesheet" />
-    <link href="css/main.css" rel="stylesheet" />
-    <script src="cordova.js"></script>
-    <script src="kendo/js/jquery.min.js"></script>
-    <script src="kendo/js/kendo.mobile.min.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/details.js"></script>
-    <script src="js/favorites.js"></script>
-</head>
-
-<body>
-    <div data-role="view" id="index" data-title="Available">
-        <ul data-role="listview" data-source="Spaces.data" data-template="spaces-template"></ul>
-    </div>
-    <script type="text/x-kendo-template" id="spaces-template">
-        <a href="views/login.html">
-            <div class="storageImage"><img src="#: image_url #" /></div>
-            <div class="storageTitle">#: name #</div>
-            <div class="nearbyUniversity">#: university #</div>
-        </a>
-    </script>
-    <div data-role="layout" data-id="main-layout">
-        <div data-role="header">
-            <div data-role="navbar"> <span data-role="view-title"></span>
-                <a href="views/settings.html" data-role="button" data-align="right" data-icon="settings"></a> <a href="views/login.html" data-role="button" data-align="left">Login</a> </div>
-        </div>
-        <div data-role="footer">
-            <div data-role="tabstrip"> <a href="#index" data-icon="home">Home</a>
-                <a href="views/about.html" data-icon="globe">About</a><a href="views/faq.html" data-icon="info">FAQ</a>
-            </div>
-        </div>
-    </div>
-    <div data-role="layout" data-id="back-layout">
-        <div data-role="header">
-            <div data-role="navbar"> <a data-click="Spaces.back" data-role="button" data-align="left" data-icon="rewind">Back</a> <span data-role="view-title"></span>                </div>
-        </div>
-    </div>
-</body>
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f766e" />
+    <meta name="description" content="Discover and book community storage spaces." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%230f766e%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 font-size=%2224%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22white%22>EZ</text></svg>" />
+    <title>EZ-Storage</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

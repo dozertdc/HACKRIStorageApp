@@ -1,0 +1,94 @@
+:root { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #17211f; background: #f7f8f5; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.app-shell { min-height: 100vh; }
+.topbar { height: 76px; display: flex; align-items: center; justify-content: space-between; max-width: 1180px; margin: auto; padding: 0 24px; }
+.brand { border: 0; background: transparent; display: flex; align-items: center; gap: 9px; color: #17211f; font-family: 'Manrope', sans-serif; font-size: 20px; font-weight: 800; }
+.brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: #0f766e; color: white; font-size: 15px; letter-spacing: -1px; }
+.desktop-actions { display: flex; align-items: center; gap: 22px; }
+.nav-link { border: 0; background: transparent; color: #4c5956; font-weight: 600; }
+.primary-button, .secondary-button { border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px; background: #0f766e; color: white; font-weight: 700; }
+.secondary-button { background: #edf1ee; color: #24302d; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.secondary-button.saved { color: #0f766e; background: #e5f3ef; }
+.hero { min-height: 278px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(20,84,77,.96), rgba(20,84,77,.72)), url('/img/pictures/garage2.jpg') center 58%/cover; color: white; }
+.hero > div { max-width: 1180px; width: 100%; margin: auto; padding: 52px 24px; }
+.hero h1 { max-width: 620px; font-family: 'Manrope', sans-serif; font-size: clamp(38px, 6vw, 64px); line-height: 1.02; margin: 8px 0 16px; letter-spacing: -2.5px; }
+.hero p:last-child { font-size: 18px; margin: 0; opacity: .88; }
+.eyebrow { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #0f766e; }
+.hero .eyebrow { color: #bfe2da; }
+.filters { max-width: 1132px; min-height: 88px; margin: -44px auto 34px; padding: 16px; background: white; border-radius: 16px; box-shadow: 0 14px 40px rgba(27,50,45,.12); display: grid; grid-template-columns: 1fr 280px; gap: 12px; position: relative; z-index: 2; }
+.filters label { display: flex; flex-direction: column; justify-content: center; }
+.filters label > span { font-size: 11px; font-weight: 800; color: #77827f; margin: 0 12px 4px; }
+.filters select, .filters input { border: 0; background: #f4f6f3; border-radius: 9px; height: 56px; width: 100%; padding: 0 14px; color: #26332f; outline: none; }
+.search-box { flex-direction: row !important; align-items: center; gap: 8px; background: #f4f6f3; border-radius: 9px; padding-left: 14px; color: #75817d; }
+.search-box input { padding-left: 4px; }
+.listing-section { max-width: 1180px; margin: 0 auto; padding: 10px 24px 90px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 20px; }
+.section-heading h2 { font-family: 'Manrope', sans-serif; font-size: 28px; margin: 6px 0 0; letter-spacing: -.8px; }
+.section-heading > span { color: #77827f; font-size: 14px; }
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.space-card { position: relative; background: white; border: 1px solid #e8ebe7; border-radius: 14px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.space-card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(35,58,52,.1); }
+.card-image { display: block; width: 100%; height: 190px; border: 0; padding: 0; background: #dde5e1; }
+.card-image img { width: 100%; height: 100%; object-fit: cover; }
+.favorite { position: absolute; right: 12px; top: 12px; width: 38px; height: 38px; border: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.94); color: #65716e; box-shadow: 0 3px 12px rgba(0,0,0,.12); }
+.favorite.active svg { fill: #0f766e; color: #0f766e; }
+.card-content { padding: 16px 18px 18px; }
+.card-meta { color: #0f766e; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .7px; margin: 0 0 7px; }
+.card-title { display: block; border: 0; background: transparent; padding: 0; text-align: left; color: #17211f; font-family: 'Manrope', sans-serif; font-size: 17px; font-weight: 800; }
+.card-content > p:not(.card-meta) { color: #71807c; margin: 5px 0 14px; font-size: 14px; }
+.card-link { border: 0; background: transparent; padding: 0; color: #0f766e; font-weight: 800; }
+.card-link span { margin-left: 5px; }
+.empty-state { text-align: center; border: 1px dashed #ccd5d1; border-radius: 14px; padding: 50px; color: #697772; }
+.detail-page { max-width: 1180px; margin: auto; padding: 32px 24px 100px; }
+.back-button { border: 0; background: transparent; display: flex; align-items: center; gap: 8px; color: #596763; margin-bottom: 22px; }
+.detail-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; }
+.detail-image { width: 100%; height: 520px; object-fit: cover; border-radius: 18px; }
+.detail-info { background: white; border-radius: 18px; padding: 34px; border: 1px solid #e8ebe7; align-self: start; }
+.detail-info h1 { font-family: 'Manrope', sans-serif; font-size: 34px; line-height: 1.12; margin: 10px 0; }
+.detail-school { color: #71807c; }
+.price-row { border-top: 1px solid #edf0ed; margin: 24px 0; padding-top: 20px; }
+.price-row strong { font-family: 'Manrope', sans-serif; font-size: 30px; }
+.price-row span { color: #71807c; }
+.full { width: 100%; margin-top: 10px; }
+.form-page { min-height: calc(100vh - 76px); display: grid; place-items: start center; padding: 60px 20px 110px; background: #f1f4f1; }
+.form-card { width: min(480px, 100%); background: white; border: 1px solid #e3e8e4; border-radius: 18px; padding: 34px; box-shadow: 0 16px 44px rgba(41,64,58,.08); }
+.form-card h1 { font-family: 'Manrope', sans-serif; margin: 8px 0 24px; font-size: 30px; }
+.form-card label { display: grid; gap: 7px; margin: 16px 0; font-size: 13px; font-weight: 700; color: #596663; }
+.form-card input, .form-card select { width: 100%; height: 48px; border: 1px solid #dbe3df; border-radius: 9px; background: white; padding: 0 12px; }
+.form-error { background: #fff1ef; color: #9e3527; padding: 10px 12px; border-radius: 8px; }
+.demo-note { color: #83908d; font-size: 12px; text-align: center; }
+.booking-total { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #edf0ed; padding: 18px 0 8px; }
+.confirmation, .profile-card { text-align: center; }
+.check { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%; background: #dff2ec; color: #0f766e; font-size: 30px; margin: 0 auto 18px; }
+.profile-card p:not(.eyebrow) { color: #71807c; margin-bottom: 24px; }
+.mobile-nav { display: none; }
+
+@media (max-width: 820px) {
+  .topbar { height: 66px; padding: 0 16px; }
+  .desktop-actions { display: none; }
+  .hero { min-height: 290px; }
+  .hero > div { padding: 44px 20px; }
+  .hero h1 { font-size: 42px; letter-spacing: -1.8px; }
+  .filters { margin: -28px 16px 24px; grid-template-columns: 1fr; }
+  .listing-section { padding: 10px 16px 100px; }
+  .card-grid { grid-template-columns: 1fr 1fr; }
+  .card-image { height: 150px; }
+  .detail-grid { grid-template-columns: 1fr; }
+  .detail-image { height: 300px; }
+  .mobile-nav { position: fixed; z-index: 10; bottom: 0; left: 0; right: 0; height: 72px; display: grid; grid-template-columns: repeat(4, 1fr); background: rgba(255,255,255,.96); border-top: 1px solid #e5e9e6; padding: 7px 8px 5px; backdrop-filter: blur(12px); }
+  .mobile-nav button { border: 0; background: transparent; color: #7a8683; display: grid; place-items: center; gap: 3px; font-size: 11px; }
+  .mobile-nav button.active { color: #0f766e; }
+  .detail-page { padding-bottom: 100px; }
+  .form-page { min-height: calc(100vh - 66px); padding-top: 28px; }
+}
+@media (max-width: 560px) {
+  .card-grid { grid-template-columns: 1fr; }
+  .card-image { height: 210px; }
+  .section-heading h2 { font-size: 23px; }
+  .detail-image { height: 240px; }
+  .detail-info { padding: 24px; }
+  .detail-info h1 { font-size: 28px; }
+}
